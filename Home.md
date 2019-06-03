@@ -1,1 +1,2 @@
 - [React Multi Page Application Renderer Dip Dive](https://github.com/lnesi/react-mpar/wiki/React-Multi-Page-Application-Renderer-Dip-Dive)
+- [React-MPAR Server Side Rendering considerations](https://github.com/lnesi/react-mpar/wiki/React-MPAR-Server-Side-Rendering-Considerations)
