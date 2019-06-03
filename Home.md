@@ -1,1 +1,1 @@
-Welcome to the react-mpar wiki!
+- [React Multi Page Application Renderer Dip Dive](https://github.com/lnesi/react-mpar/wiki/React-Multi-Page-Application-Renderer-Dip-Dive)
