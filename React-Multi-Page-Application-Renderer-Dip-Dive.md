@@ -12,7 +12,7 @@ A very common approach to bringing a solution to this problem is [web components
 ## How it works?
 In order to understand how React-MPAR works please consider the following graph.
 
-![React MPAR Render Flow](render-flow.png)
+![React MPAR Render Flow](https://raw.githubusercontent.com/lnesi/react-mpar/master/render-flow.png)
 
 Lets now take a look to the render process, first the client makes a request via the browser to the alien CMS or Web Platform (1), this web app example AEM, CMS, Drupal, Magento, Wordpress; or any other  will gather the necessary templates an assets based on the path requested example **/route/page.html** and will return back (2) this resources back to the browser via classic HTTP transport. In Web architecture principles for integration projects "The glass" this is where the web platform resolves the URL and retrieves the necessary HTML markup to be delivered to the browser.
 
